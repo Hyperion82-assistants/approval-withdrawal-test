@@ -12,7 +12,7 @@ R = "repos/" + REPO
 pull = lambda n: api(f"{R}/pulls/{n}")[1]
 merge = lambda n, sha: api(f"{R}/pulls/{n}/merge", {"sha": sha, "merge_method": "merge"}, "PUT")
 def approval(n): return next((r["id"] for r in reversed(api(f"{R}/pulls/{n}/reviews")[1]) if r["state"] == "APPROVED"), None)
-dismiss = lambda n, i: api(f"{R}/pulls/{n}/reviews/{i}/dismissals", {"message": "Withdrawn in a test"}, "PUT")
+def dismiss(n, i): return api(f"{R}/pulls/{n}/reviews/{i}/dismissals", {"message": "Withdrawn in a test"}, "PUT")
 say = lambda **k: print("RESULT " + json.dumps(k), flush=True)
 short = lambda r: [r[0], (r[1] or {}).get("message", "")[:110].replace("\n", " ")]
 def sh(*a): return subprocess.run(a, capture_output=True, text=True, check=True).stdout.strip()
@@ -56,7 +56,7 @@ def after(n):
     say(kind="after", pull=n, withdrawn=d[0], tries=tries, merged=bool(pull(n)["merged_at"]))
 def cut(n):
     """The program that withdraws is killed somewhere on the way. Somebody merges meanwhile; then the withdrawal is done again."""
-    sha, i, wait = pull(n)["head"]["sha"], approval(n), random.uniform(0, .6); p = multiprocessing.Process(target=dismiss, args=(n, i)); p.start(); time.sleep(wait); alive = p.is_alive(); p.kill(); p.join()
+    sha, i, wait = pull(n)["head"]["sha"], approval(n), random.uniform(0, 1.3); p = multiprocessing.Process(target=dismiss, args=(n, i)); p.start(); time.sleep(wait); alive = p.is_alive(); p.kill(); p.join()
     half = api(f"{R}/pulls/{n}/reviews/{i}")[1]["state"]; again = None
     if half == "APPROVED": again = short(dismiss(n, i))
     m = merge(n, sha); time.sleep(1.5); e = pull(n); say(kind="cut", pull=n, killed_after=round(wait, 2), was_running=alive, state_then=half, again=again, merge=short(m), merged=bool(e["merged_at"]), dangerous=bool(e["merged_at"]))
