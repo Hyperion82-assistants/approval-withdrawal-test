@@ -64,12 +64,13 @@ def control(n): r = merge(n, pull(n)["head"]["sha"]); say(kind="control", pull=n
 def rules():
     for x in api(f"{R}/rulesets")[1]: q = api(f"{R}/rulesets/{x['id']}")[1]; say(kind="rule", seen_by="automation", name=q["name"], enforcement=q["enforcement"], can_bypass=q.get("current_user_can_bypass"), rules=q["rules"])
     say(kind="direct push", result=short(api(f"{R}/contents/direct.txt", {"message": "direct", "content": "eA=="}, "PUT")))
-do, pulls = sys.argv[1], [x for x in sys.argv[2].split(",") if x]
-if do == "prepare": prepare(int(pulls[0]))
-elif do == "rules": rules()
-else:
-    for job in pulls:
-        kind, n = job.split(":") if ":" in job else (do, job)
-        try: {"race": race, "after": after, "cut": cut, "control": control}[kind](int(n))
-        except Exception as e: say(kind=kind, pull=n, error=repr(e)[:200])
-say(kind="limit", left=api("rate_limit")[1]["resources"]["core"]["remaining"])
+if __name__ == "__main__":
+    do, pulls = sys.argv[1], [x for x in sys.argv[2].split(",") if x]
+    if do == "prepare": prepare(int(pulls[0]))
+    elif do == "rules": rules()
+    else:
+        for job in pulls:
+            kind, n = job.split(":") if ":" in job else (do, job)
+            try: {"race": race, "after": after, "cut": cut, "control": control}[kind](int(n))
+            except Exception as e: say(kind=kind, pull=n, error=repr(e)[:200])
+    say(kind="limit", left=api("rate_limit")[1]["resources"]["core"]["remaining"])

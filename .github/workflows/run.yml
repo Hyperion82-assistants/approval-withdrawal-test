@@ -11,5 +11,5 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
-      - run: python3 run.py "$DO" "$PULLS"
+      - run: if [ "$DO" = order ]; then python3 order.py "$PULLS"; else python3 run.py "$DO" "$PULLS"; fi
         env: {GH_TOKEN: "${{ github.token }}", DO: "${{ inputs.do }}", PULLS: "${{ inputs.pulls }}"}
