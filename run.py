@@ -12,7 +12,7 @@ R = "repos/" + REPO
 pull = lambda n: api(f"{R}/pulls/{n}")[1]
 merge = lambda n, sha: api(f"{R}/pulls/{n}/merge", {"sha": sha, "merge_method": "merge"}, "PUT")
 def approval(n): return next((r["id"] for r in reversed(api(f"{R}/pulls/{n}/reviews")[1]) if r["state"] == "APPROVED"), None)
-dismiss = lambda n, i: api(f"{R}/pulls/{n}/reviews/{i}/dismissals", {"message": "Withdrawn in a test"}, "PUT")
+def dismiss(n, i): return api(f"{R}/pulls/{n}/reviews/{i}/dismissals", {"message": "Withdrawn in a test"}, "PUT")
 say = lambda **k: print("RESULT " + json.dumps(k), flush=True)
 short = lambda r: [r[0], (r[1] or {}).get("message", "")[:110].replace("\n", " ")]
 def sh(*a): return subprocess.run(a, capture_output=True, text=True, check=True).stdout.strip()
@@ -56,7 +56,7 @@ def after(n):
     say(kind="after", pull=n, withdrawn=d[0], tries=tries, merged=bool(pull(n)["merged_at"]))
 def cut(n):
     """The program that withdraws is killed somewhere on the way. Somebody merges meanwhile; then the withdrawal is done again."""
-    sha, i, wait = pull(n)["head"]["sha"], approval(n), random.uniform(0, .6); p = multiprocessing.Process(target=dismiss, args=(n, i)); p.start(); time.sleep(wait); alive = p.is_alive(); p.kill(); p.join()
+    sha, i, wait = pull(n)["head"]["sha"], approval(n), random.uniform(0, 1.3); p = multiprocessing.Process(target=dismiss, args=(n, i)); p.start(); time.sleep(wait); alive = p.is_alive(); p.kill(); p.join()
     half = api(f"{R}/pulls/{n}/reviews/{i}")[1]["state"]; again = None
     if half == "APPROVED": again = short(dismiss(n, i))
     m = merge(n, sha); time.sleep(1.5); e = pull(n); say(kind="cut", pull=n, killed_after=round(wait, 2), was_running=alive, state_then=half, again=again, merge=short(m), merged=bool(e["merged_at"]), dangerous=bool(e["merged_at"]))
@@ -64,12 +64,13 @@ def control(n): r = merge(n, pull(n)["head"]["sha"]); say(kind="control", pull=n
 def rules():
     for x in api(f"{R}/rulesets")[1]: q = api(f"{R}/rulesets/{x['id']}")[1]; say(kind="rule", seen_by="automation", name=q["name"], enforcement=q["enforcement"], can_bypass=q.get("current_user_can_bypass"), rules=q["rules"])
     say(kind="direct push", result=short(api(f"{R}/contents/direct.txt", {"message": "direct", "content": "eA=="}, "PUT")))
-do, pulls = sys.argv[1], [x for x in sys.argv[2].split(",") if x]
-if do == "prepare": prepare(int(pulls[0]))
-elif do == "rules": rules()
-else:
-    for job in pulls:
-        kind, n = job.split(":") if ":" in job else (do, job)
-        try: {"race": race, "after": after, "cut": cut, "control": control}[kind](int(n))
-        except Exception as e: say(kind=kind, pull=n, error=repr(e)[:200])
-say(kind="limit", left=api("rate_limit")[1]["resources"]["core"]["remaining"])
+if __name__ == "__main__":
+    do, pulls = sys.argv[1], [x for x in sys.argv[2].split(",") if x]
+    if do == "prepare": prepare(int(pulls[0]))
+    elif do == "rules": rules()
+    else:
+        for job in pulls:
+            kind, n = job.split(":") if ":" in job else (do, job)
+            try: {"race": race, "after": after, "cut": cut, "control": control}[kind](int(n))
+            except Exception as e: say(kind=kind, pull=n, error=repr(e)[:200])
+    say(kind="limit", left=api("rate_limit")[1]["resources"]["core"]["remaining"])
