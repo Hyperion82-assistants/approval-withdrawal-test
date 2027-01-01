@@ -9,3 +9,5 @@ say(kind="service, direct push", answer=short(api(f"{R}/git/refs/heads/main", {"
 say(kind="service, direct merge", answer=short(api(f"{R}/merges", {"base": "main", "head": sha(no)})), main_moved=main() != a)
 say(kind="service, direct file", answer=short(api(f"{R}/contents/x.txt", {"message": "x", "content": "eA=="}, "PUT")), main_moved=main() != a)
 say(kind="service, approved", pull=ok, approved=bool(approval(ok)), answer=short(merge(ok, sha(ok))), merged=bool(pull(ok)["merged_at"]))
+book = api(f"{R}/git/ref/heads/order-book")[1]["object"]["sha"]; made = api(f"{R}/git/commits", {"message": "x", "tree": api(f"{R}/git/commits/{book}")[1]["tree"]["sha"], "parents": [book]})[1]["sha"]
+say(kind="assistants' account, writes the book", answer=short(api(f"{R}/git/refs/heads/order-book", {"sha": made, "force": False}, "PATCH")), book_moved=api(f"{R}/git/ref/heads/order-book")[1]["object"]["sha"] != book)
