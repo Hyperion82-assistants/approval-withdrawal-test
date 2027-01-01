@@ -18,7 +18,7 @@ short = lambda r: [r[0], (r[1] or {}).get("message", "")[:110].replace("\n", " "
 def sh(*a): return subprocess.run(a, capture_output=True, text=True, check=True).stdout.strip()
 def prepare(count):
     sh("git", "config", "user.name", "github-actions[bot]"); sh("git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
-    base, names = sh("git", "rev-parse", "HEAD"), []
+    sh("git", "fetch", "-q", "origin", "main"); base, names = sh("git", "rev-parse", "FETCH_HEAD"), []
     for k in range(count):
         name = f"proposal/{os.environ['GITHUB_RUN_ID']}-{k:03d}"; sh("git", "checkout", "-q", "-b", name, base)
         os.makedirs("ledger", exist_ok=True); open(f"ledger/{os.environ['GITHUB_RUN_ID']}-{k:03d}.txt", "w").write(f"Fictional rule {k}\n"); sh("git", "add", "ledger"); sh("git", "commit", "-q", "-m", f"Fictional rule {k}"); names.append(name)
