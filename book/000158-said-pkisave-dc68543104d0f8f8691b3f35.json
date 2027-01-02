@@ -1,0 +1,65 @@
+{
+ "page": 158,
+ "kind": "said",
+ "after": "828748e98ca91a5997e3df6bd1814236556a6654",
+ "at": "2027-01-02T17:28:05Z",
+ "said": {
+  "candidate_id": "pkisave-dc68543104d0f8f8691b3f35",
+  "schema_version": "pkisave-candidate/3",
+  "record_type": "observation",
+  "authority_status": "provisional_unverified",
+  "nature": "founder",
+  "domain": "business",
+  "project": "harbour-cinema",
+  "subject": "seat-myep0x7i",
+  "scope": "all",
+  "labs": [
+   "harbour-cinema"
+  ],
+  "change_type": "withdrawal",
+  "asserted_position": "Withdraw",
+  "previous_position": null,
+  "rationale": "Made up",
+  "relationship": {
+   "type": "new",
+   "prior_candidate_ids": [],
+   "prior_approved_event_ids": [],
+   "declared": {
+    "seat-myeoyfuz-000400": "unrelated",
+    "seat-myep0x7i-000401": "unrelated",
+    "shelf-10-000010": "unrelated",
+    "shelf-12-000012": "unrelated",
+    "shelf-14-000014": "unrelated",
+    "shelf-16-000016": "unrelated",
+    "shelf-18-000018": "unrelated",
+    "shelf-2-000002": "unrelated",
+    "shelf-20-000020": "unrelated",
+    "shelf-22-000022": "unrelated",
+    "shelf-24-000024": "unrelated",
+    "shelf-26-000026": "unrelated"
+   },
+   "verification": "declared_by_the_assistant"
+  },
+  "source": {
+   "surface": "not stated",
+   "conversation_url": null,
+   "message_id": "mcmyep0x7i",
+   "original_message_time_utc": null,
+   "anchor": null,
+   "run": null,
+   "evidence_sha256": null,
+   "user_excerpt": "Cancel that myep0x7i",
+   "fidelity": "current_thread_text",
+   "coverage": "partial"
+  },
+  "collection": {
+   "observed_at_utc": "2027-01-02T17:28:04Z",
+   "clock_basis": "this_computer",
+   "recorded_by": "measuring"
+  },
+  "approval": {
+   "founder_authenticated": false,
+   "promotion": "not_authorised"
+  }
+ }
+}
