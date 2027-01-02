@@ -1,0 +1,13 @@
+format: pki-proposal/2
+id: music-000018
+kind: decision
+project: shop
+subject: music
+scope: all
+replaces: nothing
+labs: shop
+decision: Music at noon
+reason: Customers asked
+source: PKISAVE:pkisave-0c94bc6564cf5ef4672cdb3e
+quote: Music at noon then
+prepared_by: test
