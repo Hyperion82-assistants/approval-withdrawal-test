@@ -1,0 +1,62 @@
+{
+ "page": 23,
+ "kind": "said",
+ "after": "3979cb1d56ca5db60cdcde188e4894157a0408a9",
+ "at": "2027-01-02T17:22:43Z",
+ "said": {
+  "candidate_id": "pkisave-d0f3f3644d3c937e88c79ec1",
+  "schema_version": "pkisave-candidate/3",
+  "record_type": "observation",
+  "authority_status": "provisional_unverified",
+  "nature": "founder",
+  "domain": "business",
+  "project": "harbour-cinema",
+  "subject": "seat-myeow2yi",
+  "scope": "all",
+  "labs": [
+   "harbour-cinema"
+  ],
+  "change_type": "withdrawal",
+  "asserted_position": "Withdraw",
+  "previous_position": null,
+  "rationale": "Made up",
+  "relationship": {
+   "type": "new",
+   "prior_candidate_ids": [],
+   "prior_approved_event_ids": [],
+   "declared": {
+    "pkisave-32187779085284f3ade4d007": "unrelated",
+    "pkisave-497fc1886d90c5ead9abb1de": "unrelated",
+    "pkisave-9e370dbbb1e9045c32a0c966": "unrelated",
+    "pkisave-ed3e0741a4a2d748d4111172": "unrelated",
+    "seat-myeok1b9-000300": "unrelated",
+    "seat-myeomkrk-000301": "unrelated",
+    "seat-myeop71a-000302": "unrelated",
+    "seat-myeorqo3-000303": "unrelated",
+    "seat-myeow2yi-000304": "unrelated"
+   },
+   "verification": "declared_by_the_assistant"
+  },
+  "source": {
+   "surface": "not stated",
+   "conversation_url": null,
+   "message_id": "mcmyeow2yi",
+   "original_message_time_utc": null,
+   "anchor": null,
+   "run": null,
+   "evidence_sha256": null,
+   "user_excerpt": "Cancel that myeow2yi",
+   "fidelity": "current_thread_text",
+   "coverage": "partial"
+  },
+  "collection": {
+   "observed_at_utc": "2027-01-02T17:22:42Z",
+   "clock_basis": "this_computer",
+   "recorded_by": "measuring"
+  },
+  "approval": {
+   "founder_authenticated": false,
+   "promotion": "not_authorised"
+  }
+ }
+}
