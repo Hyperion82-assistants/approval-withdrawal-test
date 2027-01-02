@@ -1,0 +1,13 @@
+format: pki-proposal/2
+id: seat-myeomkrk-000301
+kind: decision
+project: harbour-cinema
+subject: seat-myeomkrk
+scope: all
+replaces: nothing
+labs: harbour-cinema
+decision: Seat myeomkrk is kept free
+reason: Made up
+source: PKISAVE:pkisave-908bee774b1fcbe7bd292b01
+quote: Keep seat myeomkrk free
+prepared_by: measuring
