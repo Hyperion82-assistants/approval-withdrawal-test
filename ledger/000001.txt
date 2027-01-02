@@ -1,0 +1,13 @@
+format: pki-proposal/2
+id: returns-000001
+kind: decision
+project: shop
+subject: returns
+scope: all
+replaces: nothing
+labs: shop
+decision: Refunds within 30 days
+reason: Customers asked
+source: PKISAVE:pkisave-a8208cd437472bd561697753
+quote: Let's give refunds within 30 days
+prepared_by: test
