@@ -1,0 +1,59 @@
+{
+ "page": 37,
+ "kind": "said",
+ "after": "7ad560df2f4de12f833a624ca9319499084234d0",
+ "at": "2026-12-31T00:00:00Z",
+ "said": {
+  "candidate_id": "pkisave-889955cabf6716b6b22139f3",
+  "schema_version": "pkisave-candidate/3",
+  "record_type": "observation",
+  "authority_status": "provisional_unverified",
+  "nature": "founder",
+  "domain": "business",
+  "project": "lantern-cafe",
+  "subject": "shelf-13",
+  "scope": "all",
+  "labs": [
+   "lantern-cafe"
+  ],
+  "change_type": "decision",
+  "asserted_position": "Shelf 13 holds the made-up books about number 13",
+  "previous_position": null,
+  "rationale": "Customers asked",
+  "relationship": {
+   "type": "new",
+   "prior_candidate_ids": [],
+   "prior_approved_event_ids": [],
+   "declared": {
+    "shelf-1-000001": "unrelated",
+    "shelf-11-000011": "unrelated",
+    "shelf-3-000003": "unrelated",
+    "shelf-5-000005": "unrelated",
+    "shelf-7-000007": "unrelated",
+    "shelf-9-000009": "unrelated"
+   },
+   "verification": "declared_by_the_assistant"
+  },
+  "source": {
+   "surface": "not stated",
+   "conversation_url": null,
+   "message_id": "fill13",
+   "original_message_time_utc": null,
+   "anchor": null,
+   "run": null,
+   "evidence_sha256": null,
+   "user_excerpt": "Put the books about 13 on shelf 13",
+   "fidelity": "current_thread_text",
+   "coverage": "partial"
+  },
+  "collection": {
+   "observed_at_utc": "2026-12-31T00:00:00Z",
+   "clock_basis": "this_computer",
+   "recorded_by": "measuring"
+  },
+  "approval": {
+   "founder_authenticated": false,
+   "promotion": "not_authorised"
+  }
+ }
+}

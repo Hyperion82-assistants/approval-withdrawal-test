@@ -1,0 +1,57 @@
+{
+ "page": 28,
+ "kind": "said",
+ "after": "a0b57fd9811c768d90ee105c7fe122c897204e3d",
+ "at": "2026-12-31T00:00:00Z",
+ "said": {
+  "candidate_id": "pkisave-ebf32c296cab1ea40ed1387f",
+  "schema_version": "pkisave-candidate/3",
+  "record_type": "observation",
+  "authority_status": "provisional_unverified",
+  "nature": "founder",
+  "domain": "business",
+  "project": "harbour-cinema",
+  "subject": "shelf-10",
+  "scope": "all",
+  "labs": [
+   "harbour-cinema"
+  ],
+  "change_type": "decision",
+  "asserted_position": "Shelf 10 holds the made-up books about number 10",
+  "previous_position": null,
+  "rationale": "Customers asked",
+  "relationship": {
+   "type": "new",
+   "prior_candidate_ids": [],
+   "prior_approved_event_ids": [],
+   "declared": {
+    "shelf-2-000002": "unrelated",
+    "shelf-4-000004": "unrelated",
+    "shelf-6-000006": "unrelated",
+    "shelf-8-000008": "unrelated"
+   },
+   "verification": "declared_by_the_assistant"
+  },
+  "source": {
+   "surface": "not stated",
+   "conversation_url": null,
+   "message_id": "fill10",
+   "original_message_time_utc": null,
+   "anchor": null,
+   "run": null,
+   "evidence_sha256": null,
+   "user_excerpt": "Put the books about 10 on shelf 10",
+   "fidelity": "current_thread_text",
+   "coverage": "partial"
+  },
+  "collection": {
+   "observed_at_utc": "2026-12-31T00:00:00Z",
+   "clock_basis": "this_computer",
+   "recorded_by": "measuring"
+  },
+  "approval": {
+   "founder_authenticated": false,
+   "promotion": "not_authorised"
+  }
+ }
+}

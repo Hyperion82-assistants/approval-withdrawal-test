@@ -1,0 +1,58 @@
+{
+ "page": 34,
+ "kind": "said",
+ "after": "d787f7d680ba7ee3be34d9759a374ae17997e9b8",
+ "at": "2026-12-31T00:00:00Z",
+ "said": {
+  "candidate_id": "pkisave-5a59d86d0a37e7f436ad0785",
+  "schema_version": "pkisave-candidate/3",
+  "record_type": "observation",
+  "authority_status": "provisional_unverified",
+  "nature": "founder",
+  "domain": "business",
+  "project": "harbour-cinema",
+  "subject": "shelf-12",
+  "scope": "all",
+  "labs": [
+   "harbour-cinema"
+  ],
+  "change_type": "decision",
+  "asserted_position": "Shelf 12 holds the made-up books about number 12",
+  "previous_position": null,
+  "rationale": "Customers asked",
+  "relationship": {
+   "type": "new",
+   "prior_candidate_ids": [],
+   "prior_approved_event_ids": [],
+   "declared": {
+    "shelf-10-000010": "unrelated",
+    "shelf-2-000002": "unrelated",
+    "shelf-4-000004": "unrelated",
+    "shelf-6-000006": "unrelated",
+    "shelf-8-000008": "unrelated"
+   },
+   "verification": "declared_by_the_assistant"
+  },
+  "source": {
+   "surface": "not stated",
+   "conversation_url": null,
+   "message_id": "fill12",
+   "original_message_time_utc": null,
+   "anchor": null,
+   "run": null,
+   "evidence_sha256": null,
+   "user_excerpt": "Put the books about 12 on shelf 12",
+   "fidelity": "current_thread_text",
+   "coverage": "partial"
+  },
+  "collection": {
+   "observed_at_utc": "2026-12-31T00:00:00Z",
+   "clock_basis": "this_computer",
+   "recorded_by": "measuring"
+  },
+  "approval": {
+   "founder_authenticated": false,
+   "promotion": "not_authorised"
+  }
+ }
+}

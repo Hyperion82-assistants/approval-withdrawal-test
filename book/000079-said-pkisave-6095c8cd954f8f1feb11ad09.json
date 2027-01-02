@@ -1,0 +1,65 @@
+{
+ "page": 79,
+ "kind": "said",
+ "after": "f93a41bedbede7a84092225ecbb7a3724cf88ed7",
+ "at": "2026-12-31T00:00:00Z",
+ "said": {
+  "candidate_id": "pkisave-6095c8cd954f8f1feb11ad09",
+  "schema_version": "pkisave-candidate/3",
+  "record_type": "observation",
+  "authority_status": "provisional_unverified",
+  "nature": "founder",
+  "domain": "business",
+  "project": "lantern-cafe",
+  "subject": "shelf-27",
+  "scope": "all",
+  "labs": [
+   "lantern-cafe"
+  ],
+  "change_type": "decision",
+  "asserted_position": "Shelf 27 holds the made-up books about number 27",
+  "previous_position": null,
+  "rationale": "Customers asked",
+  "relationship": {
+   "type": "new",
+   "prior_candidate_ids": [],
+   "prior_approved_event_ids": [],
+   "declared": {
+    "shelf-1-000001": "unrelated",
+    "shelf-11-000011": "unrelated",
+    "shelf-13-000013": "unrelated",
+    "shelf-15-000015": "unrelated",
+    "shelf-17-000017": "unrelated",
+    "shelf-19-000019": "unrelated",
+    "shelf-21-000021": "unrelated",
+    "shelf-23-000023": "unrelated",
+    "shelf-25-000025": "unrelated",
+    "shelf-3-000003": "unrelated",
+    "shelf-5-000005": "unrelated",
+    "shelf-7-000007": "unrelated"
+   },
+   "verification": "declared_by_the_assistant"
+  },
+  "source": {
+   "surface": "not stated",
+   "conversation_url": null,
+   "message_id": "fill27",
+   "original_message_time_utc": null,
+   "anchor": null,
+   "run": null,
+   "evidence_sha256": null,
+   "user_excerpt": "Put the books about 27 on shelf 27",
+   "fidelity": "current_thread_text",
+   "coverage": "partial"
+  },
+  "collection": {
+   "observed_at_utc": "2026-12-31T00:00:00Z",
+   "clock_basis": "this_computer",
+   "recorded_by": "measuring"
+  },
+  "approval": {
+   "founder_authenticated": false,
+   "promotion": "not_authorised"
+  }
+ }
+}
