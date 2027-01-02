@@ -1,0 +1,56 @@
+{
+ "page": 11,
+ "kind": "said",
+ "after": "e02e378d55e3d544905845ad36fb3991cf70fce0",
+ "at": "2027-01-02T17:16:59Z",
+ "said": {
+  "candidate_id": "pkisave-32187779085284f3ade4d007",
+  "schema_version": "pkisave-candidate/3",
+  "record_type": "observation",
+  "authority_status": "provisional_unverified",
+  "nature": "founder",
+  "domain": "business",
+  "project": "harbour-cinema",
+  "subject": "seat-myeomkrk",
+  "scope": "all",
+  "labs": [
+   "harbour-cinema"
+  ],
+  "change_type": "withdrawal",
+  "asserted_position": "Withdraw",
+  "previous_position": null,
+  "rationale": "Made up",
+  "relationship": {
+   "type": "new",
+   "prior_candidate_ids": [],
+   "prior_approved_event_ids": [],
+   "declared": {
+    "pkisave-497fc1886d90c5ead9abb1de": "unrelated",
+    "seat-myeok1b9-000300": "unrelated",
+    "seat-myeomkrk-000301": "unrelated"
+   },
+   "verification": "declared_by_the_assistant"
+  },
+  "source": {
+   "surface": "not stated",
+   "conversation_url": null,
+   "message_id": "mcmyeomkrk",
+   "original_message_time_utc": null,
+   "anchor": null,
+   "run": null,
+   "evidence_sha256": null,
+   "user_excerpt": "Cancel that myeomkrk",
+   "fidelity": "current_thread_text",
+   "coverage": "partial"
+  },
+  "collection": {
+   "observed_at_utc": "2027-01-02T17:16:58Z",
+   "clock_basis": "this_computer",
+   "recorded_by": "measuring"
+  },
+  "approval": {
+   "founder_authenticated": false,
+   "promotion": "not_authorised"
+  }
+ }
+}
