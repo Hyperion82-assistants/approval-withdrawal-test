@@ -1,0 +1,13 @@
+format: pki-proposal/2
+id: seat-myep3g6s-000402
+kind: decision
+project: harbour-cinema
+subject: seat-myep3g6s
+scope: all
+replaces: nothing
+labs: harbour-cinema
+decision: Seat myep3g6s is kept free
+reason: Made up
+source: PKISAVE:pkisave-52da83d05fbd0b16e1160c19
+quote: Keep seat myep3g6s free
+prepared_by: measuring
