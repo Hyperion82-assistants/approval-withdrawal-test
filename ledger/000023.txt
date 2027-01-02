@@ -1,0 +1,13 @@
+format: pki-proposal/2
+id: a-000023
+kind: decision
+project: shop
+subject: a
+scope: all
+replaces: nothing
+labs: shop
+decision: Entry A
+reason: Customers asked
+source: PKISAVE:pkisave-0c0934e1299dc267bb629779
+quote: Entry A then
+prepared_by: test
