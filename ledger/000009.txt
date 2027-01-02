@@ -1,0 +1,13 @@
+format: pki-proposal/2
+id: shelf-694730-000009
+kind: decision
+project: shop
+subject: shelf-694730
+scope: all
+replaces: nothing
+labs: shop
+decision: Shelf 3
+reason: Customers asked
+source: PKISAVE:pkisave-a25492344a9eccabe8f8ad3b
+quote: Shelf 3 then
+prepared_by: test
