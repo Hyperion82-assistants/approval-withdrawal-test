@@ -1,0 +1,52 @@
+{
+ "page": 4,
+ "kind": "said",
+ "after": "4bd2c25059f6c4fdc90f72401dc0a474f534fb7d",
+ "at": "2027-01-02T17:09:48Z",
+ "said": {
+  "candidate_id": "pkisave-001b448150f6471331882c27",
+  "schema_version": "pkisave-candidate/3",
+  "record_type": "observation",
+  "authority_status": "provisional_unverified",
+  "nature": "founder",
+  "domain": "business",
+  "project": "harbour-cinema",
+  "subject": "seat-myeofj1w",
+  "scope": "all",
+  "labs": [
+   "harbour-cinema"
+  ],
+  "change_type": "decision",
+  "asserted_position": "Seat myeofj1w is kept free",
+  "previous_position": null,
+  "rationale": "Made up",
+  "relationship": {
+   "type": "new",
+   "prior_candidate_ids": [],
+   "prior_approved_event_ids": [],
+   "declared": {},
+   "verification": "declared_by_the_assistant"
+  },
+  "source": {
+   "surface": "not stated",
+   "conversation_url": null,
+   "message_id": "mmyeofj1w",
+   "original_message_time_utc": null,
+   "anchor": null,
+   "run": null,
+   "evidence_sha256": null,
+   "user_excerpt": "Keep seat myeofj1w free",
+   "fidelity": "current_thread_text",
+   "coverage": "partial"
+  },
+  "collection": {
+   "observed_at_utc": "2027-01-02T17:09:47Z",
+   "clock_basis": "this_computer",
+   "recorded_by": "measuring"
+  },
+  "approval": {
+   "founder_authenticated": false,
+   "promotion": "not_authorised"
+  }
+ }
+}
