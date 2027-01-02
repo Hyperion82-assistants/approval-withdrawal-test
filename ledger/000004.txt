@@ -1,0 +1,13 @@
+format: pki-proposal/2
+id: parking-000004
+kind: decision
+project: shop
+subject: parking
+scope: all
+replaces: nothing
+labs: shop
+decision: Free parking
+reason: Customers asked
+source: PKISAVE:pkisave-46a1adcf5d293c1f035b4906
+quote: Parking is free
+prepared_by: test
