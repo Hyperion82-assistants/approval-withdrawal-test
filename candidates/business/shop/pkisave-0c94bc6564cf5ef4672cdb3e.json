@@ -1,0 +1,48 @@
+{
+  "approval": {
+    "founder_authenticated": false,
+    "promotion": "not_authorised"
+  },
+  "asserted_position": "Music at noon",
+  "authority_status": "provisional_unverified",
+  "candidate_id": "pkisave-0c94bc6564cf5ef4672cdb3e",
+  "change_type": "decision",
+  "collection": {
+    "clock_basis": "this_computer",
+    "observed_at_utc": "2027-01-02T12:08:04Z",
+    "recorded_by": "test"
+  },
+  "domain": "business",
+  "labs": [
+    "shop"
+  ],
+  "nature": "founder",
+  "previous_position": null,
+  "project": "shop",
+  "rationale": "Customers asked",
+  "record_type": "observation",
+  "relationship": {
+    "declared": {
+      "lights-000017": "unrelated"
+    },
+    "prior_approved_event_ids": [],
+    "prior_candidate_ids": [],
+    "type": "new",
+    "verification": "declared_by_the_assistant"
+  },
+  "schema_version": "pkisave-candidate/3",
+  "scope": "all",
+  "source": {
+    "anchor": null,
+    "conversation_url": null,
+    "coverage": "partial",
+    "evidence_sha256": null,
+    "fidelity": "current_thread_text",
+    "message_id": "m17691667",
+    "original_message_time_utc": null,
+    "run": null,
+    "surface": "not stated",
+    "user_excerpt": "Music at noon then"
+  },
+  "subject": "music"
+}
