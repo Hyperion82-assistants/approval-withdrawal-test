@@ -1,0 +1,13 @@
+format: pki-proposal/2
+id: returns-000002
+kind: decision
+project: shop
+subject: returns
+scope: all
+replaces: returns-000001
+labs: shop
+decision: Refunds within 60 days
+reason: Customers asked
+source: PKISAVE:pkisave-f667f4168ba6fe14bd6a70df
+quote: Make that 60 days
+prepared_by: test
