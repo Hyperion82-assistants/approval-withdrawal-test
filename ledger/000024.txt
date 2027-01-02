@@ -1,13 +1,13 @@
 format: pki-proposal/2
-id: a-000023
+id: b-000024
 kind: decision
 project: shop
-subject: a
+subject: b
 scope: all
 replaces: nothing
 labs: shop
-decision: Entry A
+decision: Entry B
 reason: Customers asked
-source: PKISAVE:pkisave-0c0934e1299dc267bb629779
-quote: Entry A then
+source: PKISAVE:pkisave-e458d790d1a7331b31d746eb
+quote: Entry B then
 prepared_by: test
