@@ -1,0 +1,49 @@
+{
+  "approval": {
+    "founder_authenticated": false,
+    "promotion": "not_authorised"
+  },
+  "asserted_position": "Shelf 2",
+  "authority_status": "provisional_unverified",
+  "candidate_id": "pkisave-47f383a7bd76fbd0fafa801a",
+  "change_type": "decision",
+  "collection": {
+    "clock_basis": "this_computer",
+    "observed_at_utc": "2027-01-02T12:01:06Z",
+    "recorded_by": "test"
+  },
+  "domain": "business",
+  "labs": [
+    "shop"
+  ],
+  "nature": "founder",
+  "previous_position": null,
+  "project": "shop",
+  "rationale": "Customers asked",
+  "record_type": "observation",
+  "relationship": {
+    "declared": {
+      "pkisave-190b5b2b8167e64e7c335b8b": "unrelated",
+      "pkisave-f4caf416c40ab6f976b6bea7": "unrelated"
+    },
+    "prior_approved_event_ids": [],
+    "prior_candidate_ids": [],
+    "type": "new",
+    "verification": "declared_by_the_assistant"
+  },
+  "schema_version": "pkisave-candidate/3",
+  "scope": "all",
+  "source": {
+    "anchor": null,
+    "conversation_url": null,
+    "coverage": "partial",
+    "evidence_sha256": null,
+    "fidelity": "current_thread_text",
+    "message_id": "m172038556",
+    "original_message_time_utc": null,
+    "run": null,
+    "surface": "not stated",
+    "user_excerpt": "Shelf 2 then"
+  },
+  "subject": "shelf-599313"
+}
