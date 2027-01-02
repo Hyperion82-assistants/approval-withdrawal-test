@@ -1,0 +1,52 @@
+{
+ "page": 4,
+ "kind": "said",
+ "after": "29d3d5cf2edd881691d7fca6502afcceb9379297",
+ "at": "2027-01-02T17:00:46Z",
+ "said": {
+  "candidate_id": "pkisave-82ebc99a3a70e30e4983504f",
+  "schema_version": "pkisave-candidate/3",
+  "record_type": "observation",
+  "authority_status": "provisional_unverified",
+  "nature": "founder",
+  "domain": "business",
+  "project": "harbour-cinema",
+  "subject": "seat-myeo49ib",
+  "scope": "all",
+  "labs": [
+   "harbour-cinema"
+  ],
+  "change_type": "decision",
+  "asserted_position": "Seat myeo49ib is kept free",
+  "previous_position": null,
+  "rationale": "Made up",
+  "relationship": {
+   "type": "new",
+   "prior_candidate_ids": [],
+   "prior_approved_event_ids": [],
+   "declared": {},
+   "verification": "declared_by_the_assistant"
+  },
+  "source": {
+   "surface": "not stated",
+   "conversation_url": null,
+   "message_id": "mmyeo49ib",
+   "original_message_time_utc": null,
+   "anchor": null,
+   "run": null,
+   "evidence_sha256": null,
+   "user_excerpt": "Keep seat myeo49ib free",
+   "fidelity": "current_thread_text",
+   "coverage": "partial"
+  },
+  "collection": {
+   "observed_at_utc": "2027-01-02T17:00:45Z",
+   "clock_basis": "this_computer",
+   "recorded_by": "measuring"
+  },
+  "approval": {
+   "founder_authenticated": false,
+   "promotion": "not_authorised"
+  }
+ }
+}
