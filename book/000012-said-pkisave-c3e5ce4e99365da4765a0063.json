@@ -1,0 +1,57 @@
+{
+ "page": 12,
+ "kind": "said",
+ "after": "6da5a7259487de567a8b59d0a42e707a2db581bf",
+ "at": "2027-01-02T17:17:29Z",
+ "said": {
+  "candidate_id": "pkisave-c3e5ce4e99365da4765a0063",
+  "schema_version": "pkisave-candidate/3",
+  "record_type": "observation",
+  "authority_status": "provisional_unverified",
+  "nature": "founder",
+  "domain": "business",
+  "project": "harbour-cinema",
+  "subject": "seat-myeop71a",
+  "scope": "all",
+  "labs": [
+   "harbour-cinema"
+  ],
+  "change_type": "decision",
+  "asserted_position": "Seat myeop71a is kept free",
+  "previous_position": null,
+  "rationale": "Made up",
+  "relationship": {
+   "type": "new",
+   "prior_candidate_ids": [],
+   "prior_approved_event_ids": [],
+   "declared": {
+    "pkisave-32187779085284f3ade4d007": "unrelated",
+    "pkisave-497fc1886d90c5ead9abb1de": "unrelated",
+    "seat-myeok1b9-000300": "unrelated",
+    "seat-myeomkrk-000301": "unrelated"
+   },
+   "verification": "declared_by_the_assistant"
+  },
+  "source": {
+   "surface": "not stated",
+   "conversation_url": null,
+   "message_id": "mmyeop71a",
+   "original_message_time_utc": null,
+   "anchor": null,
+   "run": null,
+   "evidence_sha256": null,
+   "user_excerpt": "Keep seat myeop71a free",
+   "fidelity": "current_thread_text",
+   "coverage": "partial"
+  },
+  "collection": {
+   "observed_at_utc": "2027-01-02T17:17:28Z",
+   "clock_basis": "this_computer",
+   "recorded_by": "measuring"
+  },
+  "approval": {
+   "founder_authenticated": false,
+   "promotion": "not_authorised"
+  }
+ }
+}
