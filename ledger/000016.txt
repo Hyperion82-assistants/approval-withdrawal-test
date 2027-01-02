@@ -1,0 +1,13 @@
+format: pki-proposal/2
+id: lights-000016
+kind: decision
+project: shop
+subject: lights
+scope: all
+replaces: nothing
+labs: shop
+decision: Lights on all night
+reason: Customers asked
+source: PKISAVE:pkisave-61cb4c87e1d0caacb3665e6a
+quote: Lights on all night then
+prepared_by: test
