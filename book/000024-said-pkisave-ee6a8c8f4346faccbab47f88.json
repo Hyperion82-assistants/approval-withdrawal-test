@@ -1,0 +1,63 @@
+{
+ "page": 24,
+ "kind": "said",
+ "after": "d01e4dda5091780356e7f2b46e8b642fde9d2116",
+ "at": "2027-01-02T17:23:15Z",
+ "said": {
+  "candidate_id": "pkisave-ee6a8c8f4346faccbab47f88",
+  "schema_version": "pkisave-candidate/3",
+  "record_type": "observation",
+  "authority_status": "provisional_unverified",
+  "nature": "founder",
+  "domain": "business",
+  "project": "harbour-cinema",
+  "subject": "seat-fmyeox60e",
+  "scope": "all",
+  "labs": [
+   "harbour-cinema"
+  ],
+  "change_type": "decision",
+  "asserted_position": "Seat fmyeox60e is kept free",
+  "previous_position": null,
+  "rationale": "Made up",
+  "relationship": {
+   "type": "new",
+   "prior_candidate_ids": [],
+   "prior_approved_event_ids": [],
+   "declared": {
+    "pkisave-32187779085284f3ade4d007": "unrelated",
+    "pkisave-497fc1886d90c5ead9abb1de": "unrelated",
+    "pkisave-9e370dbbb1e9045c32a0c966": "unrelated",
+    "pkisave-d0f3f3644d3c937e88c79ec1": "unrelated",
+    "pkisave-ed3e0741a4a2d748d4111172": "unrelated",
+    "seat-myeok1b9-000300": "unrelated",
+    "seat-myeomkrk-000301": "unrelated",
+    "seat-myeop71a-000302": "unrelated",
+    "seat-myeorqo3-000303": "unrelated",
+    "seat-myeow2yi-000304": "unrelated"
+   },
+   "verification": "declared_by_the_assistant"
+  },
+  "source": {
+   "surface": "not stated",
+   "conversation_url": null,
+   "message_id": "mfmyeox60e",
+   "original_message_time_utc": null,
+   "anchor": null,
+   "run": null,
+   "evidence_sha256": null,
+   "user_excerpt": "Keep seat fmyeox60e free",
+   "fidelity": "current_thread_text",
+   "coverage": "partial"
+  },
+  "collection": {
+   "observed_at_utc": "2027-01-02T17:23:14Z",
+   "clock_basis": "this_computer",
+   "recorded_by": "measuring"
+  },
+  "approval": {
+   "founder_authenticated": false,
+   "promotion": "not_authorised"
+  }
+ }
+}
