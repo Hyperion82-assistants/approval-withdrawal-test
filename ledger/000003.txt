@@ -1,0 +1,13 @@
+format: pki-proposal/2
+id: sunday-000003
+kind: decision
+project: shop
+subject: sunday
+scope: all
+replaces: nothing
+labs: shop
+decision: Open on Sunday
+reason: Customers asked
+source: PKISAVE:pkisave-26fbde83a2a8d3f222523e2b
+quote: Open on Sundays then
+prepared_by: test
