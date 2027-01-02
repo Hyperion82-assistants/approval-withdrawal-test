@@ -1,0 +1,13 @@
+format: pki-proposal/2
+id: c-000019
+kind: decision
+project: shop
+subject: c
+scope: all
+replaces: nothing
+labs: shop
+decision: Entry C
+reason: Customers asked
+source: PKISAVE:pkisave-2fdb772063d5f5c27d02f88c
+quote: Entry C then
+prepared_by: test
