@@ -1,0 +1,15 @@
+{
+ "page": 5,
+ "kind": "sent",
+ "after": "95c12d63321c9f9c1bd756159ec7d457c5c436c9",
+ "at": "2027-01-02T17:10:10Z",
+ "number": 200,
+ "commit": "3f9412830ecb4fb6f2726591100ecfd2cb3f06de",
+ "head": "proposal/000200-4ce57011c6d2",
+ "title": "Approve? Seat myeofj1w is kept free",
+ "seen": 4,
+ "settles": [],
+ "drops": [],
+ "text": "format: pki-proposal/2\nid: seat-myeofj1w-000200\nkind: decision\nproject: harbour-cinema\nsubject: seat-myeofj1w\nscope: all\nreplaces: nothing\nlabs: harbour-cinema\ndecision: Seat myeofj1w is kept free\nreason: Made up\nsource: PKISAVE:pkisave-001b448150f6471331882c27\nquote: Keep seat myeofj1w free\nprepared_by: measuring\n",
+ "body": "**A new decision** for harbour-cinema.\n\nAfter: Seat myeofj1w is kept free\n\nWhy: Made up\n\nYour words: \"Keep seat myeofj1w free\"\n\nItem: pkisave-001b448150f6471331882c27\n\nWritten by an assistant. **Open Files changed and read the file itself before approving.**"
+}
