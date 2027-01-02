@@ -1,0 +1,50 @@
+{
+  "approval": {
+    "founder_authenticated": false,
+    "promotion": "not_authorised"
+  },
+  "asserted_position": "Withdraw",
+  "authority_status": "provisional_unverified",
+  "candidate_id": "pkisave-a7ee9a0c777e4cb90949950e",
+  "change_type": "withdrawal",
+  "collection": {
+    "clock_basis": "this_computer",
+    "observed_at_utc": "2027-01-02T12:01:33Z",
+    "recorded_by": "test"
+  },
+  "domain": "business",
+  "labs": [
+    "other"
+  ],
+  "nature": "founder",
+  "previous_position": null,
+  "project": "other",
+  "rationale": "Customers asked",
+  "record_type": "observation",
+  "relationship": {
+    "declared": {
+      "pkisave-190b5b2b8167e64e7c335b8b": "unrelated",
+      "pkisave-47f383a7bd76fbd0fafa801a": "unrelated",
+      "pkisave-f4caf416c40ab6f976b6bea7": "unrelated"
+    },
+    "prior_approved_event_ids": [],
+    "prior_candidate_ids": [],
+    "type": "new",
+    "verification": "declared_by_the_assistant"
+  },
+  "schema_version": "pkisave-candidate/3",
+  "scope": "all",
+  "source": {
+    "anchor": null,
+    "conversation_url": null,
+    "coverage": "partial",
+    "evidence_sha256": null,
+    "fidelity": "current_thread_text",
+    "message_id": "m372753057",
+    "original_message_time_utc": null,
+    "run": null,
+    "surface": "not stated",
+    "user_excerpt": "Cancel that, number 498961"
+  },
+  "subject": "misc"
+}
