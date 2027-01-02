@@ -1,0 +1,52 @@
+{
+ "page": 4,
+ "kind": "said",
+ "after": "0606b0cec71d085f9a8da5cc6d3db4b60dec0385",
+ "at": "2026-12-31T00:00:00Z",
+ "said": {
+  "candidate_id": "pkisave-8a5c9be5dce75a839fedf4eb",
+  "schema_version": "pkisave-candidate/3",
+  "record_type": "observation",
+  "authority_status": "provisional_unverified",
+  "nature": "founder",
+  "domain": "business",
+  "project": "harbour-cinema",
+  "subject": "shelf-2",
+  "scope": "all",
+  "labs": [
+   "harbour-cinema"
+  ],
+  "change_type": "decision",
+  "asserted_position": "Shelf 2 holds the made-up books about number 2",
+  "previous_position": null,
+  "rationale": "Customers asked",
+  "relationship": {
+   "type": "new",
+   "prior_candidate_ids": [],
+   "prior_approved_event_ids": [],
+   "declared": {},
+   "verification": "declared_by_the_assistant"
+  },
+  "source": {
+   "surface": "not stated",
+   "conversation_url": null,
+   "message_id": "fill2",
+   "original_message_time_utc": null,
+   "anchor": null,
+   "run": null,
+   "evidence_sha256": null,
+   "user_excerpt": "Put the books about 2 on shelf 2",
+   "fidelity": "current_thread_text",
+   "coverage": "partial"
+  },
+  "collection": {
+   "observed_at_utc": "2026-12-31T00:00:00Z",
+   "clock_basis": "this_computer",
+   "recorded_by": "measuring"
+  },
+  "approval": {
+   "founder_authenticated": false,
+   "promotion": "not_authorised"
+  }
+ }
+}

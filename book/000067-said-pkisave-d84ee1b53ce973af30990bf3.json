@@ -1,0 +1,64 @@
+{
+ "page": 67,
+ "kind": "said",
+ "after": "2d88c3b30f6a2fdfa36dd7a4a475321afe6d648c",
+ "at": "2026-12-31T00:00:00Z",
+ "said": {
+  "candidate_id": "pkisave-d84ee1b53ce973af30990bf3",
+  "schema_version": "pkisave-candidate/3",
+  "record_type": "observation",
+  "authority_status": "provisional_unverified",
+  "nature": "founder",
+  "domain": "business",
+  "project": "lantern-cafe",
+  "subject": "shelf-23",
+  "scope": "all",
+  "labs": [
+   "lantern-cafe"
+  ],
+  "change_type": "decision",
+  "asserted_position": "Shelf 23 holds the made-up books about number 23",
+  "previous_position": null,
+  "rationale": "Customers asked",
+  "relationship": {
+   "type": "new",
+   "prior_candidate_ids": [],
+   "prior_approved_event_ids": [],
+   "declared": {
+    "shelf-1-000001": "unrelated",
+    "shelf-11-000011": "unrelated",
+    "shelf-13-000013": "unrelated",
+    "shelf-15-000015": "unrelated",
+    "shelf-17-000017": "unrelated",
+    "shelf-19-000019": "unrelated",
+    "shelf-21-000021": "unrelated",
+    "shelf-3-000003": "unrelated",
+    "shelf-5-000005": "unrelated",
+    "shelf-7-000007": "unrelated",
+    "shelf-9-000009": "unrelated"
+   },
+   "verification": "declared_by_the_assistant"
+  },
+  "source": {
+   "surface": "not stated",
+   "conversation_url": null,
+   "message_id": "fill23",
+   "original_message_time_utc": null,
+   "anchor": null,
+   "run": null,
+   "evidence_sha256": null,
+   "user_excerpt": "Put the books about 23 on shelf 23",
+   "fidelity": "current_thread_text",
+   "coverage": "partial"
+  },
+  "collection": {
+   "observed_at_utc": "2026-12-31T00:00:00Z",
+   "clock_basis": "this_computer",
+   "recorded_by": "measuring"
+  },
+  "approval": {
+   "founder_authenticated": false,
+   "promotion": "not_authorised"
+  }
+ }
+}

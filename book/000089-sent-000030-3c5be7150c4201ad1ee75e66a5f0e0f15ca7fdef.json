@@ -1,0 +1,15 @@
+{
+ "page": 89,
+ "kind": "sent",
+ "after": "a75d061419c499ea03b4a39784bc6662b97ee058",
+ "at": "2026-12-31T00:00:00Z",
+ "number": 30,
+ "commit": "3c5be7150c4201ad1ee75e66a5f0e0f15ca7fdef",
+ "head": "proposal/000030-a9189a698e6c",
+ "title": "Approve? Shelf 30 holds the made-up books about number 30",
+ "seen": 88,
+ "settles": [],
+ "drops": [],
+ "text": "format: pki-proposal/2\nid: shelf-30-000030\nkind: decision\nproject: harbour-cinema\nsubject: shelf-30\nscope: all\nreplaces: nothing\nlabs: harbour-cinema\ndecision: Shelf 30 holds the made-up books about number 30\nreason: Customers asked\nsource: PKISAVE:pkisave-76d1c8baff1286fe9f941d9c\nquote: Put the books about 30 on shelf 30\nprepared_by: measuring\n",
+ "body": "**A new decision** for harbour-cinema.\n\nAfter: Shelf 30 holds the made-up books about number 30\n\nWhy: Customers asked\n\nYour words: \"Put the books about 30 on shelf 30\"\n\nItem: pkisave-76d1c8baff1286fe9f941d9c\n\nWritten by an assistant. **Open Files changed and read the file itself before approving.**"
+}

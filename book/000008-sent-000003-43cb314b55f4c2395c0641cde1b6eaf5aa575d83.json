@@ -1,0 +1,15 @@
+{
+ "page": 8,
+ "kind": "sent",
+ "after": "be018787e1c50829d71654fc45dac6622d1b9907",
+ "at": "2026-12-31T00:00:00Z",
+ "number": 3,
+ "commit": "43cb314b55f4c2395c0641cde1b6eaf5aa575d83",
+ "head": "proposal/000003-9dfc9df3d08a",
+ "title": "Approve? Shelf 3 holds the made-up books about number 3",
+ "seen": 7,
+ "settles": [],
+ "drops": [],
+ "text": "format: pki-proposal/2\nid: shelf-3-000003\nkind: decision\nproject: lantern-cafe\nsubject: shelf-3\nscope: all\nreplaces: nothing\nlabs: lantern-cafe\ndecision: Shelf 3 holds the made-up books about number 3\nreason: Customers asked\nsource: PKISAVE:pkisave-ad431b50aa244abf1d7e7f43\nquote: Put the books about 3 on shelf 3\nprepared_by: measuring\n",
+ "body": "**A new decision** for lantern-cafe.\n\nAfter: Shelf 3 holds the made-up books about number 3\n\nWhy: Customers asked\n\nYour words: \"Put the books about 3 on shelf 3\"\n\nItem: pkisave-ad431b50aa244abf1d7e7f43\n\nWritten by an assistant. **Open Files changed and read the file itself before approving.**"
+}

@@ -1,0 +1,65 @@
+{
+ "page": 118,
+ "kind": "said",
+ "after": "5b4166042eb151cd30c075df4bce9aa97f86af8c",
+ "at": "2026-12-31T00:00:00Z",
+ "said": {
+  "candidate_id": "pkisave-b616fbf374328245116810cd",
+  "schema_version": "pkisave-candidate/3",
+  "record_type": "observation",
+  "authority_status": "provisional_unverified",
+  "nature": "founder",
+  "domain": "business",
+  "project": "harbour-cinema",
+  "subject": "shelf-40",
+  "scope": "all",
+  "labs": [
+   "harbour-cinema"
+  ],
+  "change_type": "decision",
+  "asserted_position": "Shelf 40 holds the made-up books about number 40",
+  "previous_position": null,
+  "rationale": "Customers asked",
+  "relationship": {
+   "type": "new",
+   "prior_candidate_ids": [],
+   "prior_approved_event_ids": [],
+   "declared": {
+    "shelf-10-000010": "unrelated",
+    "shelf-12-000012": "unrelated",
+    "shelf-14-000014": "unrelated",
+    "shelf-16-000016": "unrelated",
+    "shelf-18-000018": "unrelated",
+    "shelf-2-000002": "unrelated",
+    "shelf-20-000020": "unrelated",
+    "shelf-22-000022": "unrelated",
+    "shelf-24-000024": "unrelated",
+    "shelf-26-000026": "unrelated",
+    "shelf-28-000028": "unrelated",
+    "shelf-30-000030": "unrelated"
+   },
+   "verification": "declared_by_the_assistant"
+  },
+  "source": {
+   "surface": "not stated",
+   "conversation_url": null,
+   "message_id": "fill40",
+   "original_message_time_utc": null,
+   "anchor": null,
+   "run": null,
+   "evidence_sha256": null,
+   "user_excerpt": "Put the books about 40 on shelf 40",
+   "fidelity": "current_thread_text",
+   "coverage": "partial"
+  },
+  "collection": {
+   "observed_at_utc": "2026-12-31T00:00:00Z",
+   "clock_basis": "this_computer",
+   "recorded_by": "measuring"
+  },
+  "approval": {
+   "founder_authenticated": false,
+   "promotion": "not_authorised"
+  }
+ }
+}
