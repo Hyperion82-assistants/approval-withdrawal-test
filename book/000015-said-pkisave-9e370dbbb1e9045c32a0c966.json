@@ -1,0 +1,58 @@
+{
+ "page": 15,
+ "kind": "said",
+ "after": "1f6cb3b935bfd2c5850c8a15771862dc6de84384",
+ "at": "2027-01-02T17:18:59Z",
+ "said": {
+  "candidate_id": "pkisave-9e370dbbb1e9045c32a0c966",
+  "schema_version": "pkisave-candidate/3",
+  "record_type": "observation",
+  "authority_status": "provisional_unverified",
+  "nature": "founder",
+  "domain": "business",
+  "project": "harbour-cinema",
+  "subject": "seat-myeop71a",
+  "scope": "all",
+  "labs": [
+   "harbour-cinema"
+  ],
+  "change_type": "withdrawal",
+  "asserted_position": "Withdraw",
+  "previous_position": null,
+  "rationale": "Made up",
+  "relationship": {
+   "type": "new",
+   "prior_candidate_ids": [],
+   "prior_approved_event_ids": [],
+   "declared": {
+    "pkisave-32187779085284f3ade4d007": "unrelated",
+    "pkisave-497fc1886d90c5ead9abb1de": "unrelated",
+    "seat-myeok1b9-000300": "unrelated",
+    "seat-myeomkrk-000301": "unrelated",
+    "seat-myeop71a-000302": "unrelated"
+   },
+   "verification": "declared_by_the_assistant"
+  },
+  "source": {
+   "surface": "not stated",
+   "conversation_url": null,
+   "message_id": "mcmyeop71a",
+   "original_message_time_utc": null,
+   "anchor": null,
+   "run": null,
+   "evidence_sha256": null,
+   "user_excerpt": "Cancel that myeop71a",
+   "fidelity": "current_thread_text",
+   "coverage": "partial"
+  },
+  "collection": {
+   "observed_at_utc": "2027-01-02T17:18:58Z",
+   "clock_basis": "this_computer",
+   "recorded_by": "measuring"
+  },
+  "approval": {
+   "founder_authenticated": false,
+   "promotion": "not_authorised"
+  }
+ }
+}
