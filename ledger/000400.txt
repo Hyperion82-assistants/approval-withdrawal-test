@@ -1,0 +1,13 @@
+format: pki-proposal/2
+id: seat-myeoyfuz-000400
+kind: decision
+project: harbour-cinema
+subject: seat-myeoyfuz
+scope: all
+replaces: nothing
+labs: harbour-cinema
+decision: Seat myeoyfuz is kept free
+reason: Made up
+source: PKISAVE:pkisave-745bcf9f4c99ad26af47058b
+quote: Keep seat myeoyfuz free
+prepared_by: measuring
